@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Cup Soccer — 5 v 5</title>
+<style>
+  body {
+    margin: 0;
+    background: #0a1020;
+    color: #e8eefc;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+  }
+  h1 {
+    margin: 14px 0 4px;
+    font-size: 22px;
+    letter-spacing: 1px;
+  }
+  h1 span { color: #ffd23f; }
+  p.tagline {
+    margin: 0 0 10px;
+    color: #9fb4d8;
+    font-size: 14px;
+  }
+  canvas {
+    background: #2f9e44;
+    border: 3px solid #ffd23f;
+    border-radius: 8px;
+    max-width: 96vw;
+    height: auto;
+  }
+  div.controls {
+    margin: 12px 0 20px;
+    font-size: 14px;
+    color: #cfe0ff;
+    text-align: center;
+    line-height: 1.7;
+  }
+  div.controls b { color: #ffd23f; }
+</style>
+</head>
+<body>
+<h1>EMBER CUP <span>SOCCER</span></h1>
+<p class="tagline">Ember Foxes vs Azure Waves — 5 v 5, two-minute match, first whistle to full time.</p>
+<canvas id="pitch" width="960" height="600"></canvas>
+<div class="controls">
+  <b>Move</b> WASD / Arrows &nbsp;•&nbsp; <b>Pass</b> J &nbsp;•&nbsp; <b>Through ball</b> L &nbsp;•&nbsp; <b>Shoot</b> K &nbsp;•&nbsp; <b>Sprint</b> Shift (drains stamina)<br>
+  <b>Shoot at mouse</b> Click &nbsp;•&nbsp; <b>Switch player</b> Tab &nbsp;•&nbsp; <b>Pause</b> P &nbsp;•&nbsp; <b>Start / Rematch</b> Enter<br>
+  Pass to a teammate, sprint wide, shoot hard — a hard shot rises off the turf and the crowd roars when it goes in.<br>
+  No network needed: the whole game runs from these files alone.
+</div>
+<script type="module" src="./js/main.js"></script>
+</body>
+</html>
